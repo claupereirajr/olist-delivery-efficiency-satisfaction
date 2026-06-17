@@ -1,0 +1,7 @@
+# Eficiência Logística e Satisfação do Consumidor (Setor: Varejo / E-commerce)
+
+Este projeto utiliza o conjunto de dados reais e anonimizados de comércio eletrônico brasileiro fornecido pela plataforma Olist. A proposta é diagnosticar os principais gargalos no processo de distribuição logística e compreender sua influência direta na percepção de qualidade do cliente final.
+
+O candidato trabalhará com um modelo relacional composto por tabelas de clientes, itens de pedidos, transações financeiras, avaliações, características físicas de produtos e coordenadas de geolocalização nacional baseadas em CEPs. Utilizando SQL, realiza-se a modelagem de dados sob o esquema estrela (Star Schema), calculando variáveis derivadas como o desvio de prazo de entrega (diferença entre a data prometida no ato da compra e a entrega real do produto pelo transportador).
+
+A análise visa decifrar de que maneira as tarifas de frete cobradas e a velocidade de envio afetam a nota final concedida pelos consumidores. É possível identificar as rotas interestaduais com maiores índices de atraso e mapear padrões geográficos de reclamações recorrentes. A entrega consiste em um painel gerencial interativo em que diretores de operações consigam visualizar as correlações críticas e receber recomendações práticas sobre transportadoras parceiras e otimização de centros de distribuição

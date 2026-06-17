@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.cfg
+*$py.class
+env/
+venv/
+ENV/
+.venv/
+.ENV/
+*.env
+bin/
+lib/
+lib64/
+share/
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.pyre/
+.mypy_cache/
+.pytype/
+cython_debug/
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
